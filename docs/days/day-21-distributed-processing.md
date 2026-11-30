@@ -191,4 +191,4 @@ python 04_retry.py          # a failed task re-runs alone
 
 ---
 
-*Watch the short version on [Instagram](https://instagram.com/datadukaan) or [YouTube](https://youtube.com/@datadukaan). Previous: [Day 20](day-20-table-formats.md). Next: Day 22.*
+*Watch the short version on [Instagram](https://instagram.com/datadukaan) or [YouTube](https://youtube.com/@datadukaan). Previous: [Day 20](day-20-table-formats.md). Next: [Day 22](day-22-data-skew.md).*

@@ -243,11 +243,22 @@
     "executors",
     "shuffle"
    ]
+  },
+  {
+   "day": 22,
+   "slug": "day-22-data-skew",
+   "title": "Everyone's at paneer",
+   "topic": "Data skew",
+   "tags": [
+    "broadcast join",
+    "salting",
+    "AQE"
+   ]
   }
  ],
  "next": {
-  "day": 22,
-  "title": "One worker gets most of the work",
-  "topic": "Data skew: salting and AQE"
+  "day": 23,
+  "title": "Photocopying a small list for everyone",
+  "topic": "Broadcast joins"
  }
 }

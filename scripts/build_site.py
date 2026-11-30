@@ -15,6 +15,24 @@ e = html.escape
 def url(ep): return f"days/{ep['slug']}/"
 def module_of(day): return (day - 1) // 10
 
+# ---------------- hero art: floating isometric data cubes ----------------
+def cube(cx, cy, r, top, left, right, cls, delay):
+    k = 0.866 * r
+    T = f"{cx},{cy-r} {cx+k},{cy-r/2} {cx},{cy} {cx-k},{cy-r/2}"
+    L = f"{cx-k},{cy-r/2} {cx},{cy} {cx},{cy+r} {cx-k},{cy+r/2}"
+    R = f"{cx},{cy} {cx+k},{cy-r/2} {cx+k},{cy+r/2} {cx},{cy+r}"
+    return (f'<g class="{cls}" style="--d:{delay}s"><polygon points="{L}" fill="{left}"/>'
+            f'<polygon points="{R}" fill="{right}"/><polygon points="{T}" fill="{top}"/></g>')
+V = ("#B79CFF", "#7C55E8", "#5B3BC4"); PK = ("#FF9BD2", "#E2589E", "#B83C7E"); MT = ("#9AF5E4", "#3FC9B0", "#2A9C88"); LL = ("#E4DAFF", "#B9A6F5", "#8F7AD9")
+cubes = [(210, 190, 70, V, 0), (120, 120, 34, PK, .6), (320, 110, 28, MT, 1.2), (330, 270, 40, LL, .3), (95, 285, 26, MT, .9),
+         (230, 330, 22, PK, 1.5), (300, 40, 16, V, 1.9), (60, 40, 14, LL, 2.3)]
+HERO_ART = ('<svg class="dd-art" viewBox="0 0 400 400" role="img" aria-label="Floating data blocks">'
+            '<defs><radialGradient id="ddglow"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".45"/>'
+            '<stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient></defs>'
+            '<circle cx="210" cy="210" r="190" fill="url(#ddglow)"/>'
+            '<ellipse class="dd-shadow" cx="210" cy="372" rx="120" ry="12"/>'
+            + "".join(cube(x, y, r, *c, "dd-cube", d) for x, y, r, c, d in cubes) + '</svg>')
+
 # ---------------- home page ----------------
 shelf = []
 for d in range(1, 101):
@@ -72,8 +90,6 @@ hide: [navigation, toc, footer]
 title: Data engineering, explained like a shop
 ---
 
-<div class="dd-awning" aria-hidden="true"></div>
-
 <div class="dd-hero">
 <div class="dd-hero-text">
 <h1>Data engineering, explained like a shop.</h1>
@@ -83,12 +99,15 @@ title: Data engineering, explained like a shop
 <a class="md-button" href="#episodes">Browse all episodes</a>
 </div>
 </div>
+<div class="dd-hero-side">
+{HERO_ART}
 <a class="dd-today" href="{url(latest)}">
 <span class="dd-today-label">New today · Day {latest["day"]}</span>
 <span class="dd-today-title">{e(latest["title"])}</span>
 <span class="dd-today-topic">{e(latest["topic"])}</span>
 <span class="dd-today-cta">Read the notes and run the code</span>
 </a>
+</div>
 </div>
 
 <div class="dd-shelf-wrap">
