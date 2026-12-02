@@ -65,8 +65,9 @@ nav:
   - "Big batch processing":
     - "Day 21: Distributed processing (Spark)": days/day-21-distributed-processing.md
     - "Day 22: Data skew": days/day-22-data-skew.md
+    - "Day 23: Broadcast joins": days/day-23-broadcast-joins.md
 extra:
-  latest: {day: 22, topic: "Data skew", url: "days/day-22-data-skew/"}
+  latest: {day: 23, topic: "Broadcast joins", url: "days/day-23-broadcast-joins/"}
   social:
     - {icon: fontawesome/brands/instagram, link: "https://instagram.com/datadukaan", name: Instagram}
     - {icon: fontawesome/brands/youtube, link: "https://youtube.com/@datadukaan", name: YouTube}

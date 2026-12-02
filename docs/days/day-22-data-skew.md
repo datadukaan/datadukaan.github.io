@@ -192,4 +192,4 @@ python 04_aqe.py          # Fix 3
 
 ---
 
-*Watch the short version on [Instagram](https://instagram.com/datadukaan) or [YouTube](https://youtube.com/@datadukaan). Previous: [Day 21](day-21-distributed-processing.md). Next: Day 23.*
+*Watch the short version on [Instagram](https://instagram.com/datadukaan) or [YouTube](https://youtube.com/@datadukaan). Previous: [Day 21](day-21-distributed-processing.md). Next: [Day 23](day-23-broadcast-joins.md).*

@@ -254,11 +254,22 @@
     "salting",
     "AQE"
    ]
+  },
+  {
+   "day": 23,
+   "slug": "day-23-broadcast-joins",
+   "title": "500 GB moved to read 1 page",
+   "topic": "Broadcast joins",
+   "tags": [
+    "broadcast hash join",
+    "10 MB threshold",
+    "AQE"
+   ]
   }
  ],
  "next": {
-  "day": 23,
-  "title": "Photocopying a small list for everyone",
-  "topic": "Broadcast joins"
+  "day": 24,
+  "title": "Swapping exam papers between rooms",
+  "topic": "Reducing and tuning shuffles"
  }
 }
