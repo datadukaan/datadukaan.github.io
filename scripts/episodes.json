@@ -265,11 +265,33 @@
     "10 MB threshold",
     "AQE"
    ]
+  },
+  {
+   "day": 24,
+   "slug": "day-24-shuffles",
+   "title": "Mummy says \"take everything\"",
+   "topic": "Reducing and tuning shuffles",
+   "tags": [
+    "filter early",
+    "partial aggregation",
+    "shuffle partitions"
+   ]
+  },
+  {
+   "day": 25,
+   "slug": "day-25-out-of-memory",
+   "title": "\"Storage full\" at the wedding",
+   "topic": "Out of memory",
+   "tags": [
+    "more partitions",
+    "driver memory",
+    "memory overhead"
+   ]
   }
  ],
  "next": {
-  "day": 24,
-  "title": "Swapping exam papers between rooms",
-  "topic": "Reducing and tuning shuffles"
+  "day": 26,
+  "title": "Correcting old exam marks one class at a time",
+  "topic": "Backfills, partition by partition"
  }
 }

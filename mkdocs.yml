@@ -66,8 +66,10 @@ nav:
     - "Day 21: Distributed processing (Spark)": days/day-21-distributed-processing.md
     - "Day 22: Data skew": days/day-22-data-skew.md
     - "Day 23: Broadcast joins": days/day-23-broadcast-joins.md
+    - "Day 24: Reducing and tuning shuffles": days/day-24-shuffles.md
+    - "Day 25: Out of memory": days/day-25-out-of-memory.md
 extra:
-  latest: {day: 23, topic: "Broadcast joins", url: "days/day-23-broadcast-joins/"}
+  latest: {day: 25, topic: "Out of memory", url: "days/day-25-out-of-memory/"}
   social:
     - {icon: fontawesome/brands/instagram, link: "https://instagram.com/datadukaan", name: Instagram}
     - {icon: fontawesome/brands/youtube, link: "https://youtube.com/@datadukaan", name: YouTube}

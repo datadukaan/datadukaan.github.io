@@ -171,4 +171,4 @@ python 04_phone_book.py            # the trap
 
 ---
 
-*Watch the short version on [Instagram](https://instagram.com/datadukaan) or [YouTube](https://youtube.com/@datadukaan). Previous: [Day 22](day-22-data-skew.md). Next: Day 24.*
+*Watch the short version on [Instagram](https://instagram.com/datadukaan) or [YouTube](https://youtube.com/@datadukaan). Previous: [Day 22](day-22-data-skew.md). Next: [Day 24](day-24-shuffles.md).*
