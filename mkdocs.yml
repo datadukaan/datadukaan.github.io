@@ -68,8 +68,9 @@ nav:
     - "Day 23: Broadcast joins": days/day-23-broadcast-joins.md
     - "Day 24: Reducing and tuning shuffles": days/day-24-shuffles.md
     - "Day 25: Out of memory": days/day-25-out-of-memory.md
+    - "Day 26: Backfills": days/day-26-backfills.md
 extra:
-  latest: {day: 25, topic: "Out of memory", url: "days/day-25-out-of-memory/"}
+  latest: {day: 26, topic: "Backfills", url: "days/day-26-backfills/"}
   social:
     - {icon: fontawesome/brands/instagram, link: "https://instagram.com/datadukaan", name: Instagram}
     - {icon: fontawesome/brands/youtube, link: "https://youtube.com/@datadukaan", name: YouTube}

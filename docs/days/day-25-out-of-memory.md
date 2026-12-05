@@ -150,4 +150,4 @@ python 03_overhead.py          # Fix 3: container arithmetic
 
 ---
 
-*Watch the short version on [Instagram](https://instagram.com/datadukaan) or [YouTube](https://youtube.com/@datadukaan). Previous: [Day 24](day-24-shuffles.md). Next: Day 26.*
+*Watch the short version on [Instagram](https://instagram.com/datadukaan) or [YouTube](https://youtube.com/@datadukaan). Previous: [Day 24](day-24-shuffles.md). Next: [Day 26](day-26-backfills.md).*

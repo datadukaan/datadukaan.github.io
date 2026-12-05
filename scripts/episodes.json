@@ -287,11 +287,22 @@
     "driver memory",
     "memory overhead"
    ]
+  },
+  {
+   "day": 26,
+   "slug": "day-26-backfills",
+   "title": "Mummy vs the doodhwala",
+   "topic": "Backfills",
+   "tags": [
+    "one partition at a time",
+    "overwrite, not append",
+    "own cluster"
+   ]
   }
  ],
  "next": {
-  "day": 26,
-  "title": "Correcting old exam marks one class at a time",
-  "topic": "Backfills, partition by partition"
+  "day": 27,
+  "title": "Pressing the lift button twice",
+  "topic": "Idempotent writes"
  }
 }
